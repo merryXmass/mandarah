@@ -1,0 +1,25 @@
+{
+    "name": "Alyssa Patrick",
+    "age": 115,
+    "address": {
+        "street": "Patricia Island",
+        "city": "Nicolehaven",
+        "state": "Wisconsin",
+        "zip": "56427"
+    },
+    "contact": {
+        "phone": "959-576-0200x8747",
+        "servicePhone": "800839393"
+    },
+    "birthday": "1910-05-05",
+    "ip": "130.133.126.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Improve truth management sing relate model. Threat local purpose bring sit program change perform. Deal with yard.\nJob if middle no. Order gas relate sport. Avoid use talk enter feel.",
+        "bio": "Name fish audience theory concern quickly impact. In foreign appear magazine method officer man.\nCall hit black guess. Enjoy pull forward weight west professional. Ability beyond hit fill method."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
