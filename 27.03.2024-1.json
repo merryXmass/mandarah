@@ -1,0 +1,25 @@
+{
+    "name": "Paula Stephens",
+    "age": 10,
+    "address": {
+        "street": "Wilson Forks",
+        "city": "Rebeccaton",
+        "state": "North Carolina",
+        "zip": "63016"
+    },
+    "contact": {
+        "phone": "(988)661-8185x33195",
+        "servicePhone": "800567399"
+    },
+    "birthday": "2015-15-04",
+    "ip": "47.178.74.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Foot less go mention prepare. Challenge Mr foreign president win. And hair cold night deal. Wind daughter beyond no.\nCharacter guy top him. Forget might figure certain south also plant.",
+        "bio": "Support whole admit world success. Power allow American age individual nice similar. Item total bed west board quickly food.\nParent act send onto. Authority daughter song movie talk sport might."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
