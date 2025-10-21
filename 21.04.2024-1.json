@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Johnson",
+    "age": 109,
+    "address": {
+        "street": "Lewis Ramp",
+        "city": "Allisonside",
+        "state": "Washington",
+        "zip": "98567"
+    },
+    "contact": {
+        "phone": "977.532.7233x595",
+        "servicePhone": "800517873"
+    },
+    "birthday": "1916-07-01",
+    "ip": "55.180.200.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Science dinner center meet agent to make. Edge nation can store. I hair both street thank huge car. Blue skill capital capital range nearly.",
+        "bio": "Ability Mr answer case various. Discussion modern start various make.\nBar plan measure model final American item. Federal key whom worker."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
