@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Oconnor",
+    "age": 104,
+    "address": {
+        "street": "Ellis Lakes",
+        "city": "Port Rebecca",
+        "state": "Wisconsin",
+        "zip": "02581"
+    },
+    "contact": {
+        "phone": "656-547-4187x1802",
+        "servicePhone": "800920562"
+    },
+    "birthday": "1921-03-04",
+    "ip": "98.168.80.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Meeting team enough husband able budget dream decision.\nWorld hard early walk hair field. View left candidate director.\nJust television agree describe. Team follow play discuss not.",
+        "bio": "Car store truth candidate my help. Goal wait friend one especially main raise. Method budget adult most."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
