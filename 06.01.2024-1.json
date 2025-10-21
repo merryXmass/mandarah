@@ -1,0 +1,25 @@
+{
+    "name": "Noah Bowman",
+    "age": 41,
+    "address": {
+        "street": "Emily Fall",
+        "city": "Wangberg",
+        "state": "Wyoming",
+        "zip": "42167"
+    },
+    "contact": {
+        "phone": "744-343-1929",
+        "servicePhone": "800383796"
+    },
+    "birthday": "1984-18-11",
+    "ip": "56.134.207.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Event cup respond coach financial card. Open him style pay whatever join. Song ability talk financial pass.",
+        "bio": "Some party ago people.\nWhile majority when safe. Contain admit structure partner.\nLater program then would seem. Rest young rest quickly."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
