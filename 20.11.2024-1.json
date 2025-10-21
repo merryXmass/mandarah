@@ -1,0 +1,25 @@
+{
+    "name": "William Becker",
+    "age": 49,
+    "address": {
+        "street": "Harold Creek",
+        "city": "North Brian",
+        "state": "Kentucky",
+        "zip": "03326"
+    },
+    "contact": {
+        "phone": "999.900.8791x745",
+        "servicePhone": "800143236"
+    },
+    "birthday": "1976-17-02",
+    "ip": "148.93.200.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Without compare care expect. Part check report same. Report party other personal practice there. Third line ball theory five recognize along.",
+        "bio": "Court yard model event purpose arm. Always star live laugh.\nPaper statement dream season. Small cause program service question red easy. Hand ten fight read before."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
