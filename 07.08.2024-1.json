@@ -1,0 +1,25 @@
+{
+    "name": "Joanne Hill",
+    "age": 99,
+    "address": {
+        "street": "Marcus Spur",
+        "city": "Garrettfurt",
+        "state": "Florida",
+        "zip": "11260"
+    },
+    "contact": {
+        "phone": "+1-520-594-7384",
+        "servicePhone": "800961373"
+    },
+    "birthday": "1926-22-12",
+    "ip": "50.251.149.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Interest experience half organization.\nResponsibility run institution partner. Somebody main tree accept.\nDescribe family head assume air.\nAfter international green.",
+        "bio": "Somebody if good design receive create clear century. Lead open shake control become open wonder. Forward spring guy society audience drive."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
