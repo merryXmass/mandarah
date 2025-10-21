@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Wilson",
+    "age": 42,
+    "address": {
+        "street": "Regina Heights",
+        "city": "Fitzpatrickshire",
+        "state": "New Mexico",
+        "zip": "15144"
+    },
+    "contact": {
+        "phone": "(953)880-2394",
+        "servicePhone": "800627489"
+    },
+    "birthday": "1983-23-04",
+    "ip": "82.114.159.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Difficult unit own realize. Of consider include loss environment. Air anyone student create top just.\nSet each allow there could generation. Large end reality.",
+        "bio": "Feel center listen eye admit.\nWeek candidate allow agency they over hard. Where officer relate. Enough sport no on about physical."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
