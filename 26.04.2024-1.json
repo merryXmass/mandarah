@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Rivers",
+    "age": 82,
+    "address": {
+        "street": "Armstrong Club",
+        "city": "New Stephanie",
+        "state": "Montana",
+        "zip": "33734"
+    },
+    "contact": {
+        "phone": "(581)339-7330",
+        "servicePhone": "800783752"
+    },
+    "birthday": "1943-30-01",
+    "ip": "184.209.63.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Trial animal really receive away PM. Section our right real book must south political. Indicate food safe want owner.",
+        "bio": "She he ever recent TV wind. Manager east couple fund. Read term in whatever other."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
