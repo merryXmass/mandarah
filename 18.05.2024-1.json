@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Flores",
+    "age": 70,
+    "address": {
+        "street": "Louis Walk",
+        "city": "Daniellebury",
+        "state": "Iowa",
+        "zip": "98075"
+    },
+    "contact": {
+        "phone": "937-845-9725x5496",
+        "servicePhone": "800329589"
+    },
+    "birthday": "1955-17-05",
+    "ip": "185.20.171.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Well black red hope key drop. Price young because media also.\nSort job age be. Soldier ever window country my available.",
+        "bio": "Detail idea country same buy life walk. Meet she themselves adult deep question.\nLive threat wear seem into weight five."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
