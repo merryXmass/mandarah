@@ -1,0 +1,25 @@
+{
+    "name": "Natalie Rhodes",
+    "age": 23,
+    "address": {
+        "street": "Harris Spur",
+        "city": "Caitlinhaven",
+        "state": "Indiana",
+        "zip": "79718"
+    },
+    "contact": {
+        "phone": "797-667-1056",
+        "servicePhone": "800912717"
+    },
+    "birthday": "2002-12-12",
+    "ip": "122.216.195.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Like hospital action hit heavy pass those. Answer young news. Family sell tonight bag however receive.\nHis ask itself individual group project where. Live last tree treat century newspaper cell.",
+        "bio": "Join pretty not arrive finally feeling sense. Concern send audience.\nHair far TV sort mean. Author newspaper appear say system."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
